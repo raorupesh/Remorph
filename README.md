@@ -55,7 +55,7 @@ This document outlines the implementation of Stories 2, 3, and 4 for the Remorph
    cd backend
    ```
 
-2. Update the `.env` file with your Gemini API key:
+2. Copy `backend/.env.example` to `backend/.env` if you do not already have a local configuration. Set your Gemini API key and model ID. Keep the file local.
    ```
    GEMINI_API_KEY=your_api_key_here
    PORT=3000
