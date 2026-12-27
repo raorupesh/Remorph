@@ -1,4 +1,6 @@
-# <img src="docs/branding/project-icon.png" width="44" alt=""> Remorph - AI Code Refactoring Tool
+![Remorph project preview](docs/branding/github-social-preview.png)
+
+# Remorph - AI Code Refactoring Tool
 
 ## Implementation Summary
 
