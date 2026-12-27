@@ -1,4 +1,4 @@
-# Remorph - AI Code Refactoring Tool
+# <img src="docs/branding/project-icon.png" width="44" alt=""> Remorph - AI Code Refactoring Tool
 
 ## Implementation Summary
 
