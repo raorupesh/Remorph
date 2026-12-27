@@ -187,3 +187,8 @@ The backend returns a JSON response:
 - For best results, keep code snippets under 10KB
 - The explanation is formatted to be concise (2-3 sentences)
 
+## Project guide
+
+[Business requirements](ENGINEERING.md#business-requirements) · [Architecture](ENGINEERING.md#architecture) · [SDLC](ENGINEERING.md#software-development-lifecycle) · [Future enhancements](ENGINEERING.md#future-enhancements)
+
+The [MIT license](LICENSE) covers original contributions by Rupeshwar Rao. Other contributors retain their rights. Third-party code, course materials, datasets, media and dependencies remain subject to their respective terms. Existing ISC grants remain in effect.
